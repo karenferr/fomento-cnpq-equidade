@@ -1,0 +1,114 @@
+{
+  "arquivos": [
+    {
+      "arquivo": "fomento_2005.csv",
+      "sha256": "f1e2f161e8995f14f9ebe23e1eb75042c27612c4cb2af542068f012b79f2bfd0",
+      "linhas_brutas": 51565,
+      "total_painel_beneficiarios": "91.686,000000000",
+      "total_painel_valor": "R$ 840.924.648,82"
+    },
+    {
+      "arquivo": "fomento_2015.csv",
+      "sha256": "993d757be22bb9b63f8092cf3fc0ff366ceebc484942c96e39d9b585e7e3bf71",
+      "linhas_brutas": 107541,
+      "total_painel_beneficiarios": "189.309,000000001",
+      "total_painel_valor": "R$ 2.642.045.271,35"
+    },
+    {
+      "arquivo": "fomento_2023.csv",
+      "sha256": "3f88f658e851d60fd61a02c6cd753b92e935092c54c79e52fe8f021937f8b7fd",
+      "linhas_brutas": 84149,
+      "total_painel_beneficiarios": "169.431,999999999",
+      "total_painel_valor": "R$ 2.431.511.870,91"
+    },
+    {
+      "arquivo": "fomento_2024.csv",
+      "sha256": "153c9362042bcc8b86631ff51bff19686fd051a448c32da27c50fba81752d4f6",
+      "linhas_brutas": 92438,
+      "total_painel_beneficiarios": "174.718,999999999",
+      "total_painel_valor": "R$ 2.616.329.758,37"
+    },
+    {
+      "arquivo": "fomento_2025.csv",
+      "sha256": "02ed28042c8eb7d90af989eb7e25f52cfc4c7ceaf44d31e695f284215361c63f",
+      "linhas_brutas": 101192,
+      "total_painel_beneficiarios": "192.544,999999998",
+      "total_painel_valor": "R$ 2.867.546.023,88"
+    }
+  ],
+  "tratamento": {
+    "linhas_entrada": 436885,
+    "metricas_nao_convertidas": {
+      "qtd_beneficiarios": 0,
+      "qtd_bolsas": 0,
+      "qtd_auxilios": 0,
+      "valor_nominal": 0
+    },
+    "linhas_estorno_valor_negativo": 6,
+    "duplicatas_exatas_originais": 0,
+    "linhas_saida": 113706,
+    "data_extracao_por_ano": {
+      "2005": "11/05/2026",
+      "2015": "11/05/2026",
+      "2023": "11/05/2026",
+      "2024": "11/05/2026",
+      "2025": "11/05/2026"
+    },
+    "fator_deflacao_por_ano": {
+      "2005": 2.9202,
+      "2015": 1.6479,
+      "2023": 1.093,
+      "2024": 1.0426,
+      "2025": 1.0
+    }
+  },
+  "validacao": {
+    "anos_encontrados": [
+      2005,
+      2015,
+      2023,
+      2024,
+      2025
+    ],
+    "anos_esperados_ausentes": [],
+    "totais_conferem_com_painel": true,
+    "conferencia_por_ano": {
+      "2005": {
+        "beneficiarios_painel": 91686.0,
+        "beneficiarios_base": 91686.0,
+        "valor_painel": 840924648.82,
+        "valor_base": 840924648.82,
+        "ok": "True"
+      },
+      "2015": {
+        "beneficiarios_painel": 189309.000000001,
+        "beneficiarios_base": 189309.0,
+        "valor_painel": 2642045271.35,
+        "valor_base": 2642045271.35,
+        "ok": "True"
+      },
+      "2023": {
+        "beneficiarios_painel": 169431.999999999,
+        "beneficiarios_base": 169432.0,
+        "valor_painel": 2431511870.91,
+        "valor_base": 2431511870.91,
+        "ok": "True"
+      },
+      "2024": {
+        "beneficiarios_painel": 174718.999999999,
+        "beneficiarios_base": 174719.0,
+        "valor_painel": 2616329758.37,
+        "valor_base": 2616329758.37,
+        "ok": "True"
+      },
+      "2025": {
+        "beneficiarios_painel": 192544.999999998,
+        "beneficiarios_base": 192545.0,
+        "valor_painel": 2867546023.88,
+        "valor_base": 2867546023.88,
+        "ok": "True"
+      }
+    },
+    "valores_nulos_em_dimensoes": 0
+  }
+}

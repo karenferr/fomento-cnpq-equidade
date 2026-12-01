@@ -1,0 +1,32 @@
+# --- Segredos: NUNCA versionar ---
+.env
+.env.*
+!.env.example
+.streamlit/secrets.toml
+.streamlit/secrets.toml.*
+!.streamlit/secrets.toml.example
+*.tfvars
+!*.tfvars.example
+*.tfstate
+*.tfstate.*
+.terraform/
+.terraform.lock.hcl
+crash.log
+
+# --- Dados brutos (~300 MB; baixar do CNPq conforme README) ---
+dados/brutos/*.csv
+dados/brutos/*.xlsx
+
+# --- Ambiente Python ---
+.venv/
+.venv-*/
+venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+
+# --- SO / editores ---
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
