@@ -2,7 +2,7 @@
 
 **Disciplina:** Big Data e Analytics · UCSAL · Engenharia de Software
 **ODS:** 5 (Igualdade de Gênero) e 18 (Igualdade Étnico-Racial)
-**Dashboard publicado:** `COLE_AQUI_O_LINK_DO_STREAMLIT_CLOUD`
+**Dashboard publicado:** `https://fomento-cnpq-equidade-32b4tdket8cnqjmimixuq2.streamlit.app/`
 
 > **Pergunta de negócio:** o fomento do CNPq chega de forma equitativa a mulheres e pessoas
 > negras? Elas recebem uma parte do valor proporcional à sua presença? Conseguem chegar ao topo
@@ -282,7 +282,7 @@ padrão: mulher negra × homem branco):
 
 ## 8. Dashboard
 
-**Acesso:** `COLE_AQUI_O_LINK_DO_STREAMLIT_CLOUD`. Para rodar localmente: `streamlit run dashboard/app.py`.
+**Acesso:** `https://fomento-cnpq-equidade-32b4tdket8cnqjmimixuq2.streamlit.app/`. Para rodar localmente: `streamlit run dashboard/app.py`.
 
 - **Conexão direta** com o PostgreSQL no Aiven a cada interação (cache de 5 min), usando o
   usuário **somente leitura** `dashboard_leitura`.
